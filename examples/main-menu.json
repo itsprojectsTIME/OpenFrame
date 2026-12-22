@@ -1,0 +1,59 @@
+{
+    "version": 1,
+    "name": "MainMenu",
+    "elements": [
+        {
+            "id": "playButton",
+            "type": "button",
+            "text": "Play",
+            "position": {
+                "x": 100,
+                "y": 200
+            },
+            "size": {
+                "width": 200,
+                "height": 50
+            },
+            "style": {
+                "backgroundColor": "#2563EB",
+                "textColor": "#FFFFFF",
+                "borderRadius": 8
+            }
+        },
+        {
+            "id": "settingsButton",
+            "type": "button",
+            "text": "settings",
+            "position": {
+                "x": 100,
+                "y": 270
+            },
+            "size":{
+                "width": 200,
+                "height": 50
+            },
+            "style": {
+                "backgroundColor": "#374151",
+                "textColor": "#FFFFFF",
+                "borderRadius": 8
+            }
+        },
+        {
+            "id": "mainTitle",
+            "type": "label",
+            "text": "Main menu",
+            "position":{
+                "x": 100,
+                "y": 100
+            },
+            "size": {
+                "width":200,
+                "height":60
+            },
+            "style": {
+                "textColor": "#FFFFFF",
+                "fontSize": 32
+            }            
+        }
+    ]
+}

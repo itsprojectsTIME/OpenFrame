@@ -1,0 +1,100 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "OpenFrame UI Schema",
+    "type": "object",
+    "required": ["version", "name", "elements"],
+    "properties": {
+        "version": {
+            "type": "integer",
+            "const": 1
+        },
+        "name": {
+            "type": "string"
+        },
+        "elements": {
+    "type": "array",
+    "items": {
+        "type": "object",
+        "required": [
+            "id",
+            "type",
+            "text",
+            "position",
+            "size",
+            "style"
+        ],
+        "properties": {
+            "id": {
+                "type": "string",
+                "minLength": 1
+            },
+            "type": {
+                "type": "string",
+                "enum": ["button", "label"]
+            },
+            "text": {
+                "type": "string"
+            },
+            "position": {
+                "type": "object",
+                "required": [
+                    "x",
+                    "y"
+                ],
+            "properties":{  
+             "x": {
+                "type": "integer"
+             },
+             "y": {
+                "type": "integer"
+             } 
+            },
+            "additionalProperties": false    
+            },
+            "size": {
+                "type": "object",
+                "required":[
+                    "width",
+                    "height"
+                ],
+                "properties": {
+                    "width": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "height": {
+                        "type": "integer",
+                        "minimum": 1
+                    }
+                },
+                "additionalProperties": false
+            },
+            "style": {
+    "type": "object",
+    "properties": {
+        "backgroundColor": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "textColor": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "borderRadius": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "fontSize": {
+            "type": "integer",
+            "minimum": 1
+        }
+    },
+    "additionalProperties": false
+}
+        },
+        "additionalProperties": false
+    }
+}
+    },
+    "additionalProperties": false
+}
