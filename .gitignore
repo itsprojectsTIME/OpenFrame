@@ -1,0 +1,22 @@
+# Godot
+.godot/
+.import/
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
